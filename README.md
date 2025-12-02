@@ -16,20 +16,23 @@ Script ini bekerja dengan cara:
 
 ## 🚀 Cara Penggunaan
 
-### 1. Download atau Buat Script
-Clone repository ini atau buat file baru bernama `fix_rgb.sh` dan copy isinya.
+### 1. Clone Repository
+Clone repository ini.
+```bash
+https://github.com/DarkZagiii/linux-GTX-300-RGB-fix-main.git
+```
 
 ### 2. Beri Izin Eksekusi
 Buka terminal di folder tempat script berada, lalu jalankan:
 ```bash
-chmod +x fix_rgb.sh
+chmod +x fix_RGB.sh
 ```
 
 3. Jalankan Script
 Jalankan script dengan perintah berikut:
 
 ```Bash
-./fix_rgb.sh
+./fix_RGB.sh
 ```
 Catatan: Anda akan diminta memasukkan password root/sudo karena script ini perlu memodifikasi file sistem hardware.
 
@@ -45,7 +48,7 @@ Buat shortcut baru (misal: F12 atau Ctrl+Space).
 Isi perintahnya dengan path lengkap script, contoh:
 
 ```Bash
-sudo /home/user/fix_rgb.sh
+sudo /home/user/fix_RGB.sh
 ```
 (Tips: Konfigurasi sudoers mungkin diperlukan agar bisa dijalankan tanpa password).
 
